@@ -4,7 +4,7 @@
 
 Website katalog e-commerce furnitur modern yang berfokus pada penjualan berbagai varian sofa. Proyek ini dikembangkan untuk memenuhi tugas besar mata kuliah **Pengantar Teknologi Informasi dan Komunikasi (PTIK)**, Program Studi Teknik Multimedia dan Jaringan, Jurusan Teknik Elektro, Politeknik Negeri Jakarta (2026).
 
-🔗 **Live Demo (CodeSandbox):** [Buka Website SofaShop.](https://ibnuhilmi.github.io/Kel-5_PTIK/Sofa-Shop-Website1/index.html)
+🔗 **Live Demo (CodeSandbox):** [Buka Website SofaShop.]()
 
 ---
 
