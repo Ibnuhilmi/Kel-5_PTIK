@@ -124,6 +124,20 @@ const PRODUCTS = [
     fullDesc: `Dirancang bagi pencinta kenyamanan sinema rumah, Apex memungkinkan penyesuaian sudut kaki dan sandaran secara independen lewat tombol sentuh di sisi lengan bagian dalam.`,
     swatches: [`charcoal`, `taupe`, `obsidian`],
     shape: `recliner`
+    }, 
+    {
+    id: `apaan-kee`,
+    name: `cofa-coff`,
+    category: `Modular & Recliner`,
+    price: 200000000,
+    dimensions: `198 × 96 × 102 cm`,
+    frame: `Mekanisme Baja Karbon & Kayu Solid`,
+    cushion: `Ergonomic Contoured Foam + Microfiber`,
+    warranty: `Garansi Motor 5 Tahun • Port USB-C Tersembunyi`,
+    shortDesc: `Sofa recliner elektrik dengan motor senyap untuk kemiringan sandaran hingga 145 derajat dan sandaran kepala tinggi.`,
+    fullDesc: `Dirancang bagi pencinta kenyamanan sinema rumah, Apex memungkinkan penyesuaian sudut kaki dan sandaran secara independen lewat tombol sentuh di sisi lengan bagian dalam.`,
+    swatches: [`charcoal`, `taupe`, `obsidian`],
+    shape: `recliner`
     }
 ];
 
