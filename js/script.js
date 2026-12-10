@@ -116,24 +116,15 @@ const PRODUCTS = [
     name: `Apex Dual Power Recliner`,
     category: `Modular & Recliner`,
     price: 13900000,
+    // Produk referensi asli untuk proses pemesanan (harga dicek 10 Des 2026, dapat berubah sewaktu-waktu)
+    orderUrl: `https://www.ruparupa.com/informastore/p/cheers-moreno-sofa-recliner-fabric-3-dudukan-cokelat.html`,
+    orderStore: `INFORMA (ruparupa)`,
+    orderRefName: `Cheers Moreno Sofa Recliner Fabric 3 Seater - Cokelat`,
+    orderRefPrice: 12999000,
     dimensions: `198 × 96 × 102 cm`,
     frame: `Mekanisme Baja Karbon & Kayu Solid`,
     cushion: `Ergonomic Contoured Foam + Microfiber`,
     warranty: `Garansi Motor 3 Tahun • Port USB-C Tersembunyi`,
-    shortDesc: `Sofa recliner elektrik dengan motor senyap untuk kemiringan sandaran hingga 145 derajat dan sandaran kepala tinggi.`,
-    fullDesc: `Dirancang bagi pencinta kenyamanan sinema rumah, Apex memungkinkan penyesuaian sudut kaki dan sandaran secara independen lewat tombol sentuh di sisi lengan bagian dalam.`,
-    swatches: [`charcoal`, `taupe`, `obsidian`],
-    shape: `recliner`
-    }, 
-    {
-    id: `apaan-kee`,
-    name: `cofa-coff`,
-    category: `Modular & Recliner`,
-    price: 200000000,
-    dimensions: `198 × 96 × 102 cm`,
-    frame: `Mekanisme Baja Karbon & Kayu Solid`,
-    cushion: `Ergonomic Contoured Foam + Microfiber`,
-    warranty: `Garansi Motor 5 Tahun • Port USB-C Tersembunyi`,
     shortDesc: `Sofa recliner elektrik dengan motor senyap untuk kemiringan sandaran hingga 145 derajat dan sandaran kepala tinggi.`,
     fullDesc: `Dirancang bagi pencinta kenyamanan sinema rumah, Apex memungkinkan penyesuaian sudut kaki dan sandaran secara independen lewat tombol sentuh di sisi lengan bagian dalam.`,
     swatches: [`charcoal`, `taupe`, `obsidian`],
@@ -648,6 +639,22 @@ function openProductModal(productId) {
     setText(`spec-frame`, p.frame);
     setText(`spec-cushion`, p.cushion);
     setText(`spec-warranty`, p.warranty);
+
+    // Tombol "Lihat Produk Asli": hanya muncul jika produk punya orderUrl
+    const buyLink = document.getElementById(`modal-buy-link`);
+    const buyNote = document.getElementById(`modal-buy-note`);
+    if (buyLink && buyNote) {
+    if (p.orderUrl) {
+        buyLink.href = p.orderUrl;
+        buyLink.style.display = `inline-flex`;
+        setText(`modal-buy-label`, `Lihat Produk Asli di ${p.orderStore}`);
+        buyNote.textContent = `Produk referensi: ${p.orderRefName} \u2022 ${formatRupiah(p.orderRefPrice)} di ${p.orderStore} (dicek 10 Des 2026, harga dapat berubah).`;
+        buyNote.style.display = `block`;
+    } else {
+        buyLink.style.display = `none`;
+        buyNote.style.display = `none`;
+    }
+    }
 
     renderModalVisualAndSwatches(productId);
 
