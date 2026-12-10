@@ -43,8 +43,14 @@ Website katalog e-commerce furnitur modern yang berfokus pada penjualan berbagai
 
 ```text
 sofa-shop-website/
-├── index.html       # Halaman Beranda (Hero banner, keunggulan, 4 koleksi unggulan, footer)
-├── katalog.html     # Halaman Katalog (Filter kategori, pencarian, 8 model sofa, quick-view modal)
-├── tentang.html     # Halaman Tentang Kami (Filosofi desain, tujuan website, profil Kelompok 5)
-├── kontak.html      # Halaman Kontak (Form konsultasi interaktif, info lokasi & WhatsApp)
-└── README.md        # Dokumentasi proyek
+ibnuhilmi-kel-5_ptik/ # Folder utama proyek
+├── README.md         # Dokumentasi proyek (deskripsi dan struktur direktori)
+├── index.html        # Halaman beranda / halaman utama website
+├── katalog.html      # Halaman katalog produk
+├── kontak.html       # Halaman informasi kontak
+├── tentang.html      # Halaman tentang kami / profil kelompok
+├── css/              # Folder untuk file styling
+│   └── style.css     # Pengaturan warna, layout, dan tampilan semua halaman
+└── js/               # Folder untuk file JavaScript
+    └── script.js     # Fungsi interaktif di website (menu, animasi, dll.)
+```
