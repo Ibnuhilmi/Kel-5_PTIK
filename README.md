@@ -12,9 +12,6 @@ Website katalog e-commerce furnitur modern yang berfokus pada penjualan berbagai
 - [Tentang Proyek](#-tentang-proyek)
 - [Fitur Utama](#-fitur-utama)
 - [Struktur Halaman & Proyek](#-struktur-halaman--proyek)
-- [Teknologi yang Digunakan](#-teknologi-yang-digunakan)
-- [Cara Menjalankan Proyek](#-cara-menjalankan-proyek)
-- [Tim Pengembang (Kelompok 5)](#-tim-pengembang-kelompok-5)
 
 ---
 
